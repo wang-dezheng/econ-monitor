@@ -1,13 +1,13 @@
 {
-  "run_id": "20261202-001951",
-  "generated_at": "2026-12-02T00:19:51.169194+08:00",
-  "report_date": "2026-12-02",
-  "composite": 34.1,
+  "run_id": "20261203-054730",
+  "generated_at": "2026-12-03T05:47:30.923631+08:00",
+  "report_date": "2026-12-03",
+  "composite": 32.9,
   "temperature": "偏冷",
   "regime": "偏冷 / 通缩压力",
-  "delta_3m": -6.8,
-  "coverage": 0.68,
-  "improving_share": 0.36,
+  "delta_3m": -7.1,
+  "coverage": 0.64,
+  "improving_share": 0.38,
   "pillars": {
     "growth": {
       "score": 42.00011108096903,
@@ -34,40 +34,39 @@
       "coverage": 1.0
     },
     "external": {
-      "score": 36.939396669836185,
-      "delta_3m": -10.078342787071039,
+      "score": 30.33947065967344,
+      "delta_3m": -12.335340551479613,
       "weight": 0.18,
-      "coverage": 0.7
+      "coverage": 0.48
     }
   },
   "news": {
-    "score": 37.9,
-    "policy_score": 17.8,
+    "score": 35.3,
+    "policy_score": 19.1,
     "policy_label": "偏收紧",
     "counts": {
-      "total": 112,
-      "positive": 17,
-      "negative": 24,
-      "neutral": 71,
+      "total": 119,
+      "positive": 6,
+      "negative": 25,
+      "neutral": 88,
       "domestic": 33,
-      "overseas": 79,
-      "official": 21
+      "overseas": 86,
+      "official": 19
     }
   },
   "narrative": {
     "verdict": "数据与情绪共振向下，短期以防御为主；外部环境偏紧，地产链仍是拖累",
-    "summary": "经济温度 34.1，处于「偏冷」区间，较 3 个月前明显走弱（-6.8 分）。结构上，偏冷 / 通缩压力格局：PPI 同比（5.7%）、一线二手房环比（均值）（0.2%）、美元兑离岸人民币 3 个月变化（-0.6%）是主要支撑，新增人民币贷款同比（-3,696.1%）、沪铜 3 个月涨跌（-15.6%）、CPI 同比（0.7%）是主要拖累。最新 CPI 0.7%、制造业 PMI 49.4，社零 0.4%、固投 —、出口 —。新闻面偏悲观（38 分），政策信号偏收紧。",
+    "summary": "经济温度 32.9，处于「偏冷」区间，较 3 个月前明显走弱（-7.1 分）。结构上，偏冷 / 通缩压力格局：PPI 同比（5.7%）、一线二手房环比（均值）（0.2%）是主要支撑，新增人民币贷款同比（-3,696.1%）、沪铜 3 个月涨跌（-14.8%）、美国 CPI 同比（3.7%）是主要拖累。最新 CPI 0.7%、制造业 PMI 49.4，社零 0.4%、固投 —、出口 —。新闻面偏悲观（35 分），政策信号偏收紧。",
     "drivers": [
       "PPI 同比：5.7%，评分 69",
-      "一线二手房环比（均值）：0.2%，评分 58",
-      "美元兑离岸人民币 3 个月变化：-0.6%，评分 53"
+      "一线二手房环比（均值）：0.2%，评分 58"
     ],
     "risks": [
       "新增人民币贷款同比：-3,696.1%，评分 5",
-      "沪铜 3 个月涨跌：-15.6%，评分 15",
-      "CPI 同比：0.7%，评分 34",
+      "沪铜 3 个月涨跌：-14.8%，评分 15",
+      "美国 CPI 同比：3.7%，评分 31",
       "新闻情绪偏弱，注意预期自我强化",
-      "数据覆盖率仅 68%，结论置信度受影响"
+      "数据覆盖率仅 64%，结论置信度受影响"
     ],
     "watch": [
       "11月 CPI / PPI",
@@ -90,7 +89,7 @@
       "score": 45.2,
       "score_delta_3m": 1.6,
       "period": "2026-11-30",
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "weight": 0.18,
       "source": "国家统计局",
@@ -126,7 +125,7 @@
       "score": 39.6,
       "score_delta_3m": -0.7,
       "period": "2026-10-31",
-      "age_days": 32,
+      "age_days": 33,
       "status": "ok",
       "weight": 0.16,
       "source": "国家统计局",
@@ -180,7 +179,7 @@
       "score": 35.6,
       "score_delta_3m": -3.6,
       "period": "2026-09-30",
-      "age_days": 63,
+      "age_days": 64,
       "status": "ok",
       "weight": 0.1,
       "source": "国家统计局",
@@ -198,7 +197,7 @@
       "score": 47.6,
       "score_delta_3m": 5.6,
       "period": "2026-11-30",
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "weight": 0.08,
       "source": "国家统计局",
@@ -234,7 +233,7 @@
       "score": 33.6,
       "score_delta_3m": 5.6,
       "period": "2026-10-31",
-      "age_days": 32,
+      "age_days": 33,
       "status": "ok",
       "weight": 0.55,
       "source": "国家统计局",
@@ -252,7 +251,7 @@
       "score": 69.2,
       "score_delta_3m": -2.1,
       "period": "2026-10-31",
-      "age_days": 32,
+      "age_days": 33,
       "status": "ok",
       "weight": 0.45,
       "source": "国家统计局",
@@ -324,7 +323,7 @@
       "score": 5.0,
       "score_delta_3m": -6.4,
       "period": "2026-10-31",
-      "age_days": 32,
+      "age_days": 33,
       "status": "ok",
       "weight": 0.2,
       "source": "中国人民银行",
@@ -360,7 +359,7 @@
       "score": 30.0,
       "score_delta_3m": -6.4,
       "period": "2026-10-31",
-      "age_days": 32,
+      "age_days": 33,
       "status": "ok",
       "weight": 0.4,
       "source": "国家统计局 / 东方财富",
@@ -378,7 +377,7 @@
       "score": 27.0,
       "score_delta_3m": 4.7,
       "period": "2026-10-31",
-      "age_days": 32,
+      "age_days": 33,
       "status": "ok",
       "weight": 0.3,
       "source": "国家统计局 / 东方财富",
@@ -396,7 +395,7 @@
       "score": 58.0,
       "score_delta_3m": -1.0,
       "period": "2026-10-31",
-      "age_days": 32,
+      "age_days": 33,
       "status": "ok",
       "weight": 0.3,
       "source": "国家统计局 / 东方财富",
@@ -409,17 +408,17 @@
       "pillar": "external",
       "unit": "%",
       "decimals": 1,
-      "value": -0.6483924339310443,
-      "prior": -0.9779696338195865,
-      "score": 53.2,
-      "score_delta_3m": -3.3,
-      "period": "2026-12-01",
-      "age_days": 1,
-      "status": "ok",
+      "value": null,
+      "prior": null,
+      "score": null,
+      "score_delta_3m": null,
+      "period": "",
+      "age_days": null,
+      "status": "missing",
       "weight": 0.22,
       "source": "东方财富",
       "note": "数值为正表示人民币贬值，通常对应资本流出与风险偏好下降。",
-      "signal": "中性"
+      "signal": "—"
     },
     {
       "key": "us_curve",
@@ -450,7 +449,7 @@
       "score": 31.0,
       "score_delta_3m": -4.0,
       "period": "2026-09-30",
-      "age_days": 63,
+      "age_days": 64,
       "status": "ok",
       "weight": 0.18,
       "source": "美国劳工部",
@@ -463,11 +462,11 @@
       "pillar": "external",
       "unit": "%",
       "decimals": 1,
-      "value": -15.581692195477759,
+      "value": -14.77935813274982,
       "prior": -15.105407882676447,
-      "score": 15.0,
-      "score_delta_3m": -54.6,
-      "period": "2026-12-01",
+      "score": 15.5,
+      "score_delta_3m": -54.1,
+      "period": "2026-12-02",
       "age_days": 1,
       "status": "ok",
       "weight": 0.15,
@@ -481,11 +480,11 @@
       "pillar": "external",
       "unit": "%",
       "decimals": 1,
-      "value": -14.88045007032348,
+      "value": -11.983122362869203,
       "prior": -5.825854196189573,
-      "score": 42.1,
-      "score_delta_3m": 17.1,
-      "period": "2026-12-01",
+      "score": 44.4,
+      "score_delta_3m": 19.4,
+      "period": "2026-12-02",
       "age_days": 1,
       "status": "ok",
       "weight": 0.15,
@@ -514,93 +513,33 @@
   ],
   "market": [
     {
-      "key": "sse",
-      "name": "上证指数",
-      "date": "2026-12-01",
-      "price": 3653.22,
-      "chg_1d": -0.5788558412187839,
-      "chg_1m": 0.41753366519792223,
-      "chg_3m": -6.627442160040076,
-      "decimals": 2
-    },
-    {
-      "key": "szse",
-      "name": "深证成指",
-      "date": "2026-12-01",
-      "price": 11001.46,
-      "chg_1d": -1.3652819592352095,
-      "chg_1m": -0.08373688091926068,
-      "chg_3m": -20.517320228619653,
-      "decimals": 2
-    },
-    {
-      "key": "cyb",
-      "name": "创业板指",
-      "date": "2026-12-01",
-      "price": 2469.09,
-      "chg_1d": -2.8750914569385166,
-      "chg_1m": 0.42258103876033903,
-      "chg_3m": -27.696141592091085,
-      "decimals": 2
-    },
-    {
-      "key": "hs300",
-      "name": "沪深300",
-      "date": "2026-12-01",
-      "price": 4082.27,
-      "chg_1d": -0.7789865640008498,
-      "chg_1m": 1.6268683468926515,
-      "chg_3m": -11.07696061026534,
-      "decimals": 2
-    },
-    {
-      "key": "hsi",
-      "name": "恒生指数",
-      "date": "2026-12-01",
-      "price": 22800.89,
-      "chg_1d": -0.44335906713829365,
-      "chg_1m": -2.5324750826304254,
-      "chg_3m": -9.983683205466464,
-      "decimals": 2
-    },
-    {
-      "key": "usdcnh",
-      "name": "美元/离岸人民币",
-      "date": "2026-12-01",
-      "price": 6.6654,
-      "chg_1d": 0.19692437202170066,
-      "chg_1m": 0.27229100537058404,
-      "chg_3m": -0.7800172675578421,
-      "decimals": 4
-    },
-    {
       "key": "copper",
       "name": "沪铜主力",
-      "date": "2026-12-01",
-      "price": 92590.0,
-      "chg_1d": -0.03239041243792151,
-      "chg_1m": -14.117428809943423,
-      "chg_3m": -14.859770114942528,
+      "date": "2026-12-02",
+      "price": 93470.0,
+      "chg_1d": 0.9504266119451321,
+      "chg_1m": -11.895560373267976,
+      "chg_3m": -13.69344413665743,
       "decimals": 0
     },
     {
       "key": "brent",
       "name": "原油(SC)主力",
-      "date": "2026-12-01",
-      "price": 605.2,
-      "chg_1d": 1.1870924594549415,
-      "chg_1m": -17.039067854694988,
-      "chg_3m": 8.770668583752705,
+      "date": "2026-12-02",
+      "price": 625.8,
+      "chg_1d": 3.4038334434897344,
+      "chg_1m": -10.369521627040978,
+      "chg_3m": 8.551604509973965,
       "decimals": 1
     },
     {
       "key": "gold",
       "name": "沪金主力",
-      "date": "2026-12-01",
-      "price": 782.68,
-      "chg_1d": -0.38437062492046037,
-      "chg_1m": -6.463024045126442,
-      "chg_3m": -21.966101694915263,
+      "date": "2026-12-02",
+      "price": 775.36,
+      "chg_1d": -0.9352481218377839,
+      "chg_1m": -7.892611071513422,
+      "chg_3m": -22.097859941726107,
       "decimals": 2
     }
   ],
@@ -612,7 +551,7 @@
       "ok": true,
       "count": 60,
       "error": "",
-      "latency_ms": 1327,
+      "latency_ms": 1293,
       "cached": false
     },
     {
@@ -622,7 +561,7 @@
       "ok": true,
       "count": 4,
       "error": "",
-      "latency_ms": 2562,
+      "latency_ms": 1555,
       "cached": false
     },
     {
@@ -630,9 +569,9 @@
       "name": "国家发改委",
       "region": "domestic",
       "ok": true,
-      "count": 4,
+      "count": 2,
       "error": "",
-      "latency_ms": 621,
+      "latency_ms": 1127,
       "cached": false
     },
     {
@@ -642,7 +581,7 @@
       "ok": true,
       "count": 4,
       "error": "",
-      "latency_ms": 5247,
+      "latency_ms": 2523,
       "cached": false
     },
     {
@@ -652,7 +591,7 @@
       "ok": true,
       "count": 50,
       "error": "",
-      "latency_ms": 1315,
+      "latency_ms": 1282,
       "cached": false
     },
     {
@@ -662,7 +601,7 @@
       "ok": true,
       "count": 11,
       "error": "",
-      "latency_ms": 2081,
+      "latency_ms": 1356,
       "cached": false
     },
     {
@@ -672,7 +611,7 @@
       "ok": false,
       "count": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&limit=60 (Caused by NameResolutionError(\"HTTPSConnection(host='api-one.wallstcn.com', port=443): Failed to resolve 'api-one.wallstcn.com' ([Errno -2] Name or service not known)\"))",
-      "latency_ms": 1327,
+      "latency_ms": 1447,
       "cached": false
     },
     {
@@ -680,9 +619,9 @@
       "name": "BBC中文",
       "region": "overseas",
       "ok": true,
-      "count": 19,
+      "count": 16,
       "error": "",
-      "latency_ms": 427,
+      "latency_ms": 522,
       "cached": false
     },
     {
@@ -690,9 +629,9 @@
       "name": "CNBC Economy",
       "region": "overseas",
       "ok": true,
-      "count": 6,
+      "count": 10,
       "error": "",
-      "latency_ms": 84,
+      "latency_ms": 169,
       "cached": false
     },
     {
@@ -702,7 +641,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 323,
+      "latency_ms": 465,
       "cached": false
     },
     {
@@ -712,7 +651,7 @@
       "ok": true,
       "count": 80,
       "error": "",
-      "latency_ms": 585,
+      "latency_ms": 579,
       "cached": false
     },
     {
@@ -720,9 +659,9 @@
       "name": "Google News · Global Macro",
       "region": "overseas",
       "ok": true,
-      "count": 74,
+      "count": 80,
       "error": "",
-      "latency_ms": 2028,
+      "latency_ms": 417,
       "cached": false
     },
     {
@@ -732,7 +671,7 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "latency_ms": 239,
+      "latency_ms": 118,
       "cached": false
     },
     {
@@ -742,7 +681,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 497,
+      "latency_ms": 416,
       "cached": false
     },
     {
@@ -750,9 +689,9 @@
       "name": "纽约时报中文网",
       "region": "overseas",
       "ok": true,
-      "count": 12,
+      "count": 17,
       "error": "",
-      "latency_ms": 40,
+      "latency_ms": 55,
       "cached": false
     },
     {
@@ -760,9 +699,9 @@
       "name": "美联储",
       "region": "overseas",
       "ok": true,
-      "count": 0,
-      "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 41,
+      "count": 1,
+      "error": "",
+      "latency_ms": 68,
       "cached": false
     },
     {
@@ -772,7 +711,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/Blogs/rss",
-      "latency_ms": 1295,
+      "latency_ms": 1431,
       "cached": false
     },
     {
@@ -782,7 +721,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://cn.nikkei.com/rss.html",
-      "latency_ms": 1265,
+      "latency_ms": 1254,
       "cached": false
     },
     {
@@ -792,12 +731,12 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.zaobao.com.sg/rss/realtime/china",
-      "latency_ms": 1633,
+      "latency_ms": 1575,
       "cached": false
     }
   ],
   "files": {
-    "html": "2026-12-02.html",
-    "markdown": "2026-12-02.md"
+    "html": "2026-12-03.html",
+    "markdown": "2026-12-03.md"
   }
 }
