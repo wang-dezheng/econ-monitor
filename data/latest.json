@@ -1,11 +1,11 @@
 {
-  "run_id": "20261207-164055",
-  "generated_at": "2026-12-07T16:40:55.681819+08:00",
-  "report_date": "2026-12-07",
+  "run_id": "20261208-190357",
+  "generated_at": "2026-12-08T19:03:57.871354+08:00",
+  "report_date": "2026-12-08",
   "composite": 34.1,
   "temperature": "偏冷",
   "regime": "偏冷 / 通缩压力",
-  "delta_3m": -6.8,
+  "delta_3m": -6.9,
   "coverage": 0.68,
   "improving_share": 0.36,
   "pillars": {
@@ -34,37 +34,37 @@
       "coverage": 1.0
     },
     "external": {
-      "score": 37.03867990369099,
-      "delta_3m": -9.979059553216237,
+      "score": 36.661266709118095,
+      "delta_3m": -10.356472747789127,
       "weight": 0.18,
       "coverage": 0.7
     }
   },
   "news": {
-    "score": 48.5,
-    "policy_score": 34.0,
-    "policy_label": "偏收紧",
+    "score": 48.6,
+    "policy_score": 81.7,
+    "policy_label": "偏宽松",
     "counts": {
-      "total": 108,
-      "positive": 25,
-      "negative": 23,
-      "neutral": 60,
-      "domestic": 26,
-      "overseas": 82,
-      "official": 17
+      "total": 112,
+      "positive": 14,
+      "negative": 15,
+      "neutral": 83,
+      "domestic": 33,
+      "overseas": 79,
+      "official": 23
     }
   },
   "narrative": {
-    "verdict": "数据偏弱、政策尚未明显加码，等待方向；外部环境偏紧，地产链仍是拖累",
-    "summary": "经济温度 34.1，处于「偏冷」区间，较 3 个月前明显走弱（-6.8 分）。结构上，偏冷 / 通缩压力格局：PPI 同比（5.7%）、一线二手房环比（均值）（0.2%）、美元兑离岸人民币 3 个月变化（-0.6%）是主要支撑，新增人民币贷款同比（-3,696.1%）、沪铜 3 个月涨跌（-14.7%）、CPI 同比（0.7%）是主要拖累。最新 CPI 0.7%、制造业 PMI 49.4，社零 0.4%、固投 —、出口 —。新闻面中性（48 分），政策信号偏收紧。",
+    "verdict": "弱现实、政策托底，关注宽信用能否传导；外部环境偏紧，地产链仍是拖累",
+    "summary": "经济温度 34.1，处于「偏冷」区间，较 3 个月前明显走弱（-6.9 分）。结构上，偏冷 / 通缩压力格局：PPI 同比（5.7%）、一线二手房环比（均值）（0.2%）、美元兑离岸人民币 3 个月变化（-0.5%）是主要支撑，新增人民币贷款同比（-3,696.1%）、沪铜 3 个月涨跌（-14.1%）、CPI 同比（0.7%）是主要拖累。最新 CPI 0.7%、制造业 PMI 49.4，社零 0.4%、固投 —、出口 —。新闻面中性（49 分），政策信号偏宽松。",
     "drivers": [
       "PPI 同比：5.7%，评分 69",
       "一线二手房环比（均值）：0.2%，评分 58",
-      "美元兑离岸人民币 3 个月变化：-0.6%，评分 53"
+      "美元兑离岸人民币 3 个月变化：-0.5%，评分 53"
     ],
     "risks": [
       "新增人民币贷款同比：-3,696.1%，评分 5",
-      "沪铜 3 个月涨跌：-14.7%，评分 16",
+      "沪铜 3 个月涨跌：-14.1%，评分 17",
       "CPI 同比：0.7%，评分 34",
       "数据覆盖率仅 68%，结论置信度受影响"
     ],
@@ -89,7 +89,7 @@
       "score": 45.2,
       "score_delta_3m": 1.6,
       "period": "2026-11-30",
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "weight": 0.18,
       "source": "国家统计局",
@@ -125,7 +125,7 @@
       "score": 39.6,
       "score_delta_3m": -0.7,
       "period": "2026-10-31",
-      "age_days": 37,
+      "age_days": 38,
       "status": "ok",
       "weight": 0.16,
       "source": "国家统计局",
@@ -179,7 +179,7 @@
       "score": 35.6,
       "score_delta_3m": -3.6,
       "period": "2026-09-30",
-      "age_days": 68,
+      "age_days": 69,
       "status": "ok",
       "weight": 0.1,
       "source": "国家统计局",
@@ -197,7 +197,7 @@
       "score": 47.6,
       "score_delta_3m": 5.6,
       "period": "2026-11-30",
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "weight": 0.08,
       "source": "国家统计局",
@@ -233,7 +233,7 @@
       "score": 33.6,
       "score_delta_3m": 5.6,
       "period": "2026-10-31",
-      "age_days": 37,
+      "age_days": 38,
       "status": "ok",
       "weight": 0.55,
       "source": "国家统计局",
@@ -251,7 +251,7 @@
       "score": 69.2,
       "score_delta_3m": -2.1,
       "period": "2026-10-31",
-      "age_days": 37,
+      "age_days": 38,
       "status": "ok",
       "weight": 0.45,
       "source": "国家统计局",
@@ -323,7 +323,7 @@
       "score": 5.0,
       "score_delta_3m": -6.4,
       "period": "2026-10-31",
-      "age_days": 37,
+      "age_days": 38,
       "status": "ok",
       "weight": 0.2,
       "source": "中国人民银行",
@@ -359,7 +359,7 @@
       "score": 30.0,
       "score_delta_3m": -6.4,
       "period": "2026-10-31",
-      "age_days": 37,
+      "age_days": 38,
       "status": "ok",
       "weight": 0.4,
       "source": "国家统计局 / 东方财富",
@@ -377,7 +377,7 @@
       "score": 27.0,
       "score_delta_3m": 4.7,
       "period": "2026-10-31",
-      "age_days": 37,
+      "age_days": 38,
       "status": "ok",
       "weight": 0.3,
       "source": "国家统计局 / 东方财富",
@@ -395,7 +395,7 @@
       "score": 58.0,
       "score_delta_3m": -1.0,
       "period": "2026-10-31",
-      "age_days": 37,
+      "age_days": 38,
       "status": "ok",
       "weight": 0.3,
       "source": "国家统计局 / 东方财富",
@@ -408,11 +408,11 @@
       "pillar": "external",
       "unit": "%",
       "decimals": 1,
-      "value": -0.6454113192922772,
+      "value": -0.5231856191029838,
       "prior": -0.9779696338195865,
-      "score": 53.2,
-      "score_delta_3m": -3.3,
-      "period": "2026-12-07",
+      "score": 52.6,
+      "score_delta_3m": -3.9,
+      "period": "2026-12-08",
       "age_days": 0,
       "status": "ok",
       "weight": 0.22,
@@ -449,7 +449,7 @@
       "score": 31.0,
       "score_delta_3m": -4.0,
       "period": "2026-09-30",
-      "age_days": 68,
+      "age_days": 69,
       "status": "ok",
       "weight": 0.18,
       "source": "美国劳工部",
@@ -462,11 +462,11 @@
       "pillar": "external",
       "unit": "%",
       "decimals": 1,
-      "value": -14.679066374908823,
+      "value": -14.095550692924874,
       "prior": -15.105407882676447,
-      "score": 15.7,
-      "score_delta_3m": -53.9,
-      "period": "2026-12-07",
+      "score": 16.9,
+      "score_delta_3m": -52.6,
+      "period": "2026-12-08",
       "age_days": 0,
       "status": "ok",
       "weight": 0.15,
@@ -480,17 +480,17 @@
       "pillar": "external",
       "unit": "%",
       "decimals": 1,
-      "value": -15.13361462728552,
+      "value": -17.77777777777777,
       "prior": -5.825854196189573,
-      "score": 41.9,
-      "score_delta_3m": 16.9,
-      "period": "2026-12-07",
+      "score": 39.8,
+      "score_delta_3m": 14.8,
+      "period": "2026-12-08",
       "age_days": 0,
       "status": "ok",
       "weight": 0.15,
       "source": "上海国际能源交易中心",
       "note": "油价大幅波动对中国这个进口国偏负面；温和上行反映需求。",
-      "signal": "中性"
+      "signal": "偏弱"
     },
     {
       "key": "us10y_chg_3m",
@@ -515,91 +515,91 @@
     {
       "key": "sse",
       "name": "上证指数",
-      "date": "2026-12-07",
-      "price": 3600.62,
-      "chg_1d": -0.4993519754386333,
-      "chg_1m": -1.3307099129119426,
-      "chg_3m": -9.529660367497595,
+      "date": "2026-12-08",
+      "price": 3639.59,
+      "chg_1d": 1.082313601546403,
+      "chg_1m": -0.5791099735303007,
+      "chg_3m": -7.657197080217881,
       "decimals": 2
     },
     {
       "key": "szse",
       "name": "深证成指",
-      "date": "2026-12-07",
-      "price": 10599.24,
-      "chg_1d": -0.9514945248414564,
-      "chg_1m": -5.15883455114543,
-      "chg_3m": -23.594653548994472,
+      "date": "2026-12-08",
+      "price": 10768.18,
+      "chg_1d": 1.59388786365815,
+      "chg_1m": -3.3853154953259024,
+      "chg_3m": -20.889391729817685,
       "decimals": 2
     },
     {
       "key": "cyb",
       "name": "创业板指",
-      "date": "2026-12-07",
-      "price": 2301.07,
-      "chg_1d": -2.2522503387720882,
-      "chg_1m": -6.659013560600835,
-      "chg_3m": -32.19043858279086,
+      "date": "2026-12-08",
+      "price": 2335.84,
+      "chg_1d": 1.5110361701295538,
+      "chg_1m": -4.991539763113362,
+      "chg_3m": -29.478540202400783,
       "decimals": 2
     },
     {
       "key": "hs300",
       "name": "沪深300",
-      "date": "2026-12-07",
-      "price": 3994.11,
-      "chg_1d": -0.2915779409304986,
-      "chg_1m": -1.484110618901513,
-      "chg_3m": -13.386924691636438,
+      "date": "2026-12-08",
+      "price": 4013.84,
+      "chg_1d": 0.49397738169454364,
+      "chg_1m": -1.0421315003784404,
+      "chg_3m": -11.744166615361607,
       "decimals": 2
     },
     {
       "key": "hsi",
       "name": "恒生指数",
-      "date": "2026-12-07",
-      "price": 22351.86,
-      "chg_1d": 0.35622372322485774,
-      "chg_1m": -8.700319338481632,
-      "chg_3m": -12.045982547597456,
+      "date": "2026-12-08",
+      "price": 22552.78,
+      "chg_1d": 0.8988961097644577,
+      "chg_1m": -7.755629587364698,
+      "chg_3m": -10.919067605475819,
       "decimals": 2
     },
     {
       "key": "usdcnh",
       "name": "美元/离岸人民币",
-      "date": "2026-12-07",
-      "price": 6.6656,
-      "chg_1d": -0.012000480019203064,
-      "chg_1m": -0.12286853067217107,
-      "chg_3m": -0.6098561097442778,
+      "date": "2026-12-08",
+      "price": 6.6738,
+      "chg_1d": 0.0929869818225404,
+      "chg_1m": 0.0674733480275247,
+      "chg_3m": -0.6091113527037617,
       "decimals": 4
     },
     {
       "key": "copper",
       "name": "沪铜主力",
-      "date": "2026-12-07",
-      "price": 93580.0,
-      "chg_1d": 2.228533974218916,
-      "chg_1m": -10.243621714943407,
-      "chg_3m": -14.319721662699136,
+      "date": "2026-12-08",
+      "price": 94220.0,
+      "chg_1d": 0.6839068176960783,
+      "chg_1m": -10.69194312796209,
+      "chg_3m": -12.79155868196964,
       "decimals": 0
     },
     {
       "key": "brent",
       "name": "原油(SC)主力",
-      "date": "2026-12-07",
-      "price": 603.4,
-      "chg_1d": 0.4662004662004504,
-      "chg_1m": -6.304347826086964,
-      "chg_3m": -5.393540294763244,
+      "date": "2026-12-08",
+      "price": 584.6,
+      "chg_1d": -3.115677825654617,
+      "chg_1m": -6.314102564102564,
+      "chg_3m": -15.678638396076728,
       "decimals": 1
     },
     {
       "key": "gold",
       "name": "沪金主力",
-      "date": "2026-12-04",
-      "price": 784.26,
-      "chg_1d": -0.9297390161946417,
-      "chg_1m": -11.63665862947022,
-      "chg_3m": -18.46931137724551,
+      "date": "2026-12-08",
+      "price": 814.68,
+      "chg_1d": 0.6871663041328802,
+      "chg_1m": -7.7121754497258665,
+      "chg_3m": -13.167487369700082,
       "decimals": 2
     }
   ],
@@ -611,7 +611,7 @@
       "ok": true,
       "count": 60,
       "error": "",
-      "latency_ms": 1214,
+      "latency_ms": 1085,
       "cached": false
     },
     {
@@ -621,7 +621,7 @@
       "ok": true,
       "count": 5,
       "error": "",
-      "latency_ms": 1939,
+      "latency_ms": 4481,
       "cached": false
     },
     {
@@ -629,9 +629,9 @@
       "name": "国家发改委",
       "region": "domestic",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": "",
-      "latency_ms": 286,
+      "latency_ms": 588,
       "cached": false
     },
     {
@@ -641,7 +641,7 @@
       "ok": true,
       "count": 1,
       "error": "",
-      "latency_ms": 4290,
+      "latency_ms": 4980,
       "cached": false
     },
     {
@@ -651,7 +651,7 @@
       "ok": true,
       "count": 50,
       "error": "",
-      "latency_ms": 2381,
+      "latency_ms": 4611,
       "cached": false
     },
     {
@@ -659,9 +659,9 @@
       "name": "财政部",
       "region": "domestic",
       "ok": true,
-      "count": 9,
+      "count": 14,
       "error": "",
-      "latency_ms": 2619,
+      "latency_ms": 1403,
       "cached": false
     },
     {
@@ -671,7 +671,7 @@
       "ok": false,
       "count": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&limit=60 (Caused by NameResolutionError(\"HTTPSConnection(host='api-one.wallstcn.com', port=443): Failed to resolve 'api-one.wallstcn.com' ([Errno -2] Name or service not known)\"))",
-      "latency_ms": 1385,
+      "latency_ms": 1368,
       "cached": false
     },
     {
@@ -679,9 +679,9 @@
       "name": "BBC中文",
       "region": "overseas",
       "ok": true,
-      "count": 13,
+      "count": 18,
       "error": "",
-      "latency_ms": 265,
+      "latency_ms": 234,
       "cached": false
     },
     {
@@ -689,9 +689,9 @@
       "name": "CNBC Economy",
       "region": "overseas",
       "ok": true,
-      "count": 6,
+      "count": 3,
       "error": "",
-      "latency_ms": 133,
+      "latency_ms": 143,
       "cached": false
     },
     {
@@ -701,7 +701,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 1172,
+      "latency_ms": 751,
       "cached": false
     },
     {
@@ -709,9 +709,9 @@
       "name": "Google News · China Economy",
       "region": "overseas",
       "ok": true,
-      "count": 62,
+      "count": 80,
       "error": "",
-      "latency_ms": 438,
+      "latency_ms": 535,
       "cached": false
     },
     {
@@ -721,7 +721,7 @@
       "ok": true,
       "count": 80,
       "error": "",
-      "latency_ms": 438,
+      "latency_ms": 529,
       "cached": false
     },
     {
@@ -731,7 +731,7 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "latency_ms": 139,
+      "latency_ms": 207,
       "cached": false
     },
     {
@@ -741,7 +741,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 518,
+      "latency_ms": 647,
       "cached": false
     },
     {
@@ -749,9 +749,9 @@
       "name": "纽约时报中文网",
       "region": "overseas",
       "ok": true,
-      "count": 8,
+      "count": 15,
       "error": "",
-      "latency_ms": 88,
+      "latency_ms": 137,
       "cached": false
     },
     {
@@ -759,9 +759,9 @@
       "name": "美联储",
       "region": "overseas",
       "ok": true,
-      "count": 1,
-      "error": "",
-      "latency_ms": 53,
+      "count": 0,
+      "error": "未抓到符合时间窗口的新闻",
+      "latency_ms": 97,
       "cached": false
     },
     {
@@ -771,7 +771,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/Blogs/rss",
-      "latency_ms": 1394,
+      "latency_ms": 1438,
       "cached": false
     },
     {
@@ -781,7 +781,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://cn.nikkei.com/rss.html",
-      "latency_ms": 1331,
+      "latency_ms": 1344,
       "cached": false
     },
     {
@@ -791,12 +791,12 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.zaobao.com.sg/rss/realtime/china",
-      "latency_ms": 1730,
+      "latency_ms": 1803,
       "cached": false
     }
   ],
   "files": {
-    "html": "2026-12-07.html",
-    "markdown": "2026-12-07.md"
+    "html": "2026-12-08.html",
+    "markdown": "2026-12-08.md"
   }
 }
