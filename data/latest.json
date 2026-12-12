@@ -1,7 +1,7 @@
 {
-  "run_id": "20261211-232853",
-  "generated_at": "2026-12-11T23:28:53.154948+08:00",
-  "report_date": "2026-12-11",
+  "run_id": "20261212-225732",
+  "generated_at": "2026-12-12T22:57:32.891926+08:00",
+  "report_date": "2026-12-12",
   "composite": 32.5,
   "temperature": "偏冷",
   "regime": "偏冷 / 通缩压力",
@@ -41,17 +41,17 @@
     }
   },
   "news": {
-    "score": 42.4,
-    "policy_score": 63.9,
+    "score": 42.0,
+    "policy_score": 82.3,
     "policy_label": "偏宽松",
     "counts": {
-      "total": 144,
-      "positive": 17,
-      "negative": 24,
+      "total": 135,
+      "positive": 10,
+      "negative": 22,
       "neutral": 103,
-      "domestic": 39,
-      "overseas": 105,
-      "official": 28
+      "domestic": 32,
+      "overseas": 103,
+      "official": 26
     }
   },
   "narrative": {
@@ -89,7 +89,7 @@
       "score": 45.2,
       "score_delta_3m": 1.6,
       "period": "2026-11-30",
-      "age_days": 11,
+      "age_days": 12,
       "status": "ok",
       "weight": 0.18,
       "source": "国家统计局",
@@ -125,7 +125,7 @@
       "score": 39.6,
       "score_delta_3m": -0.7,
       "period": "2026-10-31",
-      "age_days": 41,
+      "age_days": 42,
       "status": "ok",
       "weight": 0.16,
       "source": "国家统计局",
@@ -179,7 +179,7 @@
       "score": 35.6,
       "score_delta_3m": -3.6,
       "period": "2026-09-30",
-      "age_days": 72,
+      "age_days": 73,
       "status": "ok",
       "weight": 0.1,
       "source": "国家统计局",
@@ -197,7 +197,7 @@
       "score": 47.6,
       "score_delta_3m": 5.6,
       "period": "2026-11-30",
-      "age_days": 11,
+      "age_days": 12,
       "status": "ok",
       "weight": 0.08,
       "source": "国家统计局",
@@ -233,7 +233,7 @@
       "score": 30.8,
       "score_delta_3m": 2.8,
       "period": "2026-11-30",
-      "age_days": 11,
+      "age_days": 12,
       "status": "ok",
       "weight": 0.55,
       "source": "国家统计局",
@@ -251,7 +251,7 @@
       "score": 72.5,
       "score_delta_3m": 1.2,
       "period": "2026-11-30",
-      "age_days": 11,
+      "age_days": 12,
       "status": "ok",
       "weight": 0.45,
       "source": "国家统计局",
@@ -323,7 +323,7 @@
       "score": 5.0,
       "score_delta_3m": -6.4,
       "period": "2026-10-31",
-      "age_days": 41,
+      "age_days": 42,
       "status": "ok",
       "weight": 0.2,
       "source": "中国人民银行",
@@ -359,7 +359,7 @@
       "score": 30.0,
       "score_delta_3m": -6.4,
       "period": "2026-10-31",
-      "age_days": 41,
+      "age_days": 42,
       "status": "ok",
       "weight": 0.4,
       "source": "国家统计局 / 东方财富",
@@ -377,7 +377,7 @@
       "score": 27.0,
       "score_delta_3m": 4.7,
       "period": "2026-10-31",
-      "age_days": 41,
+      "age_days": 42,
       "status": "ok",
       "weight": 0.3,
       "source": "国家统计局 / 东方财富",
@@ -395,7 +395,7 @@
       "score": 58.0,
       "score_delta_3m": -1.0,
       "period": "2026-10-31",
-      "age_days": 41,
+      "age_days": 42,
       "status": "ok",
       "weight": 0.3,
       "source": "国家统计局 / 东方财富",
@@ -449,7 +449,7 @@
       "score": 31.0,
       "score_delta_3m": -6.0,
       "period": "2026-11-30",
-      "age_days": 11,
+      "age_days": 12,
       "status": "ok",
       "weight": 0.18,
       "source": "美国劳工部",
@@ -467,7 +467,7 @@
       "score": 15.0,
       "score_delta_3m": -54.6,
       "period": "2026-12-11",
-      "age_days": 0,
+      "age_days": 1,
       "status": "ok",
       "weight": 0.15,
       "source": "上海期货交易所",
@@ -485,7 +485,7 @@
       "score": 36.8,
       "score_delta_3m": 11.8,
       "period": "2026-12-11",
-      "age_days": 0,
+      "age_days": 1,
       "status": "ok",
       "weight": 0.15,
       "source": "上海国际能源交易中心",
@@ -551,7 +551,7 @@
       "ok": true,
       "count": 60,
       "error": "",
-      "latency_ms": 2796,
+      "latency_ms": 1634,
       "cached": false
     },
     {
@@ -559,9 +559,9 @@
       "name": "中国人民银行",
       "region": "domestic",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": "",
-      "latency_ms": 1671,
+      "latency_ms": 2111,
       "cached": false
     },
     {
@@ -571,7 +571,7 @@
       "ok": true,
       "count": 4,
       "error": "",
-      "latency_ms": 1456,
+      "latency_ms": 293,
       "cached": false
     },
     {
@@ -581,7 +581,7 @@
       "ok": true,
       "count": 3,
       "error": "",
-      "latency_ms": 3789,
+      "latency_ms": 4104,
       "cached": false
     },
     {
@@ -591,7 +591,7 @@
       "ok": true,
       "count": 50,
       "error": "",
-      "latency_ms": 3012,
+      "latency_ms": 1274,
       "cached": false
     },
     {
@@ -601,7 +601,7 @@
       "ok": true,
       "count": 15,
       "error": "",
-      "latency_ms": 1608,
+      "latency_ms": 2654,
       "cached": false
     },
     {
@@ -611,7 +611,7 @@
       "ok": false,
       "count": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&limit=60 (Caused by NameResolutionError(\"HTTPSConnection(host='api-one.wallstcn.com', port=443): Failed to resolve 'api-one.wallstcn.com' ([Errno -2] Name or service not known)\"))",
-      "latency_ms": 1417,
+      "latency_ms": 1321,
       "cached": false
     },
     {
@@ -619,9 +619,9 @@
       "name": "BBC中文",
       "region": "overseas",
       "ok": true,
-      "count": 23,
+      "count": 17,
       "error": "",
-      "latency_ms": 335,
+      "latency_ms": 272,
       "cached": false
     },
     {
@@ -629,9 +629,9 @@
       "name": "CNBC Economy",
       "region": "overseas",
       "ok": true,
-      "count": 12,
+      "count": 9,
       "error": "",
-      "latency_ms": 128,
+      "latency_ms": 69,
       "cached": false
     },
     {
@@ -641,7 +641,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 482,
+      "latency_ms": 759,
       "cached": false
     },
     {
@@ -651,7 +651,7 @@
       "ok": true,
       "count": 80,
       "error": "",
-      "latency_ms": 583,
+      "latency_ms": 522,
       "cached": false
     },
     {
@@ -661,7 +661,17 @@
       "ok": true,
       "count": 80,
       "error": "",
-      "latency_ms": 499,
+      "latency_ms": 583,
+      "cached": false
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch",
+      "region": "overseas",
+      "ok": true,
+      "count": 10,
+      "error": "",
+      "latency_ms": 184,
       "cached": false
     },
     {
@@ -671,7 +681,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 276,
+      "latency_ms": 454,
       "cached": false
     },
     {
@@ -679,9 +689,9 @@
       "name": "纽约时报中文网",
       "region": "overseas",
       "ok": true,
-      "count": 20,
+      "count": 17,
       "error": "",
-      "latency_ms": 63,
+      "latency_ms": 471,
       "cached": false
     },
     {
@@ -689,9 +699,9 @@
       "name": "美联储",
       "region": "overseas",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": "",
-      "latency_ms": 51,
+      "latency_ms": 56,
       "cached": false
     },
     {
@@ -701,17 +711,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/Blogs/rss",
-      "latency_ms": 1304,
-      "cached": false
-    },
-    {
-      "id": "marketwatch",
-      "name": "MarketWatch",
-      "region": "overseas",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: 400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories/",
-      "latency_ms": 1275,
+      "latency_ms": 1322,
       "cached": false
     },
     {
@@ -721,7 +721,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://cn.nikkei.com/rss.html",
-      "latency_ms": 1453,
+      "latency_ms": 1395,
       "cached": false
     },
     {
@@ -731,12 +731,12 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.zaobao.com.sg/rss/realtime/china",
-      "latency_ms": 1576,
+      "latency_ms": 1641,
       "cached": false
     }
   ],
   "files": {
-    "html": "2026-12-11.html",
-    "markdown": "2026-12-11.md"
+    "html": "2026-12-12.html",
+    "markdown": "2026-12-12.md"
   }
 }
