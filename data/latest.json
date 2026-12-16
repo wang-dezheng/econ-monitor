@@ -1,11 +1,11 @@
 {
-  "run_id": "20261216-034246",
-  "generated_at": "2026-12-16T03:42:46.217842+08:00",
+  "run_id": "20261216-195000",
+  "generated_at": "2026-12-16T19:50:00.169936+08:00",
   "report_date": "2026-12-16",
   "composite": 31.8,
   "temperature": "偏冷",
   "regime": "偏冷 / 通缩压力",
-  "delta_3m": -8.2,
+  "delta_3m": -8.3,
   "coverage": 0.64,
   "improving_share": 0.46,
   "pillars": {
@@ -34,35 +34,35 @@
       "coverage": 1.0
     },
     "external": {
-      "score": 27.36823136427567,
-      "delta_3m": -16.056579846877387,
+      "score": 27.132647679324894,
+      "delta_3m": -16.292163531828162,
       "weight": 0.18,
       "coverage": 0.48
     }
   },
   "news": {
-    "score": 32.2,
-    "policy_score": 17.8,
+    "score": 28.6,
+    "policy_score": 18.5,
     "policy_label": "偏收紧",
     "counts": {
-      "total": 133,
-      "positive": 19,
-      "negative": 41,
-      "neutral": 73,
-      "domestic": 49,
-      "overseas": 84,
-      "official": 36
+      "total": 142,
+      "positive": 12,
+      "negative": 44,
+      "neutral": 86,
+      "domestic": 48,
+      "overseas": 94,
+      "official": 38
     }
   },
   "narrative": {
     "verdict": "数据与情绪共振向下，短期以防御为主；外部环境偏紧，地产链仍是拖累",
-    "summary": "经济温度 31.8，处于「偏冷」区间，较 3 个月前明显走弱（-8.2 分）。结构上，偏冷 / 通缩压力格局：PPI 同比（5.3%）是主要支撑，新增人民币贷款同比（-82.6%）、沪铜 3 个月涨跌（-17.9%）、CPI 同比（0.6%）是主要拖累。最新 CPI 0.6%、制造业 PMI 49.4，社零 0.5%、固投 —、出口 —。新闻面偏悲观（32 分），政策信号偏收紧。",
+    "summary": "经济温度 31.8，处于「偏冷」区间，较 3 个月前明显走弱（-8.3 分）。结构上，偏冷 / 通缩压力格局：PPI 同比（5.3%）是主要支撑，新增人民币贷款同比（-82.6%）、沪铜 3 个月涨跌（-16.6%）、CPI 同比（0.6%）是主要拖累。最新 CPI 0.6%、制造业 PMI 49.4，社零 0.5%、固投 —、出口 —。新闻面偏悲观（29 分），政策信号偏收紧。",
     "drivers": [
       "PPI 同比：5.3%，评分 72"
     ],
     "risks": [
       "新增人民币贷款同比：-82.6%，评分 5",
-      "沪铜 3 个月涨跌：-17.9%，评分 15",
+      "沪铜 3 个月涨跌：-16.6%，评分 15",
       "CPI 同比：0.6%，评分 31",
       "新闻情绪偏弱，注意预期自我强化",
       "数据覆盖率仅 64%，结论置信度受影响"
@@ -461,12 +461,12 @@
       "pillar": "external",
       "unit": "%",
       "decimals": 1,
-      "value": -17.94310722100656,
+      "value": -16.57549234135668,
       "prior": -15.105407882676447,
       "score": 15.0,
       "score_delta_3m": -54.6,
-      "period": "2026-12-15",
-      "age_days": 1,
+      "period": "2026-12-16",
+      "age_days": 0,
       "status": "ok",
       "weight": 0.15,
       "source": "上海期货交易所",
@@ -479,12 +479,12 @@
       "pillar": "external",
       "unit": "%",
       "decimals": 1,
-      "value": -23.277074542897324,
+      "value": -24.219409282700433,
       "prior": -5.825854196189573,
-      "score": 35.4,
-      "score_delta_3m": 10.4,
-      "period": "2026-12-15",
-      "age_days": 1,
+      "score": 34.6,
+      "score_delta_3m": 9.6,
+      "period": "2026-12-16",
+      "age_days": 0,
       "status": "ok",
       "weight": 0.15,
       "source": "上海国际能源交易中心",
@@ -514,31 +514,31 @@
     {
       "key": "copper",
       "name": "沪铜主力",
-      "date": "2026-12-15",
-      "price": 90000.0,
-      "chg_1d": -1.1206328279498967,
-      "chg_1m": -13.536362762993559,
-      "chg_3m": -18.977313647821394,
+      "date": "2026-12-16",
+      "price": 91500.0,
+      "chg_1d": 1.6666666666666607,
+      "chg_1m": -11.60274369626123,
+      "chg_3m": -18.449197860962563,
       "decimals": 0
     },
     {
       "key": "brent",
       "name": "原油(SC)主力",
-      "date": "2026-12-15",
-      "price": 545.5,
-      "chg_1d": -0.16471449487553969,
-      "chg_1m": -12.129510309278347,
-      "chg_3m": -26.432906271072156,
+      "date": "2026-12-16",
+      "price": 538.8,
+      "chg_1d": -1.22823098075161,
+      "chg_1m": -7.32714138286894,
+      "chg_3m": -29.934980494148256,
       "decimals": 1
     },
     {
       "key": "gold",
       "name": "沪金主力",
-      "date": "2026-12-15",
-      "price": 798.66,
-      "chg_1d": -0.12755102040815647,
-      "chg_1m": -3.8407821229050287,
-      "chg_3m": -16.1265253827897,
+      "date": "2026-12-16",
+      "price": 796.96,
+      "chg_1d": -0.21285653469560462,
+      "chg_1m": -4.5168092396904,
+      "chg_3m": -16.73875342150901,
       "decimals": 2
     }
   ],
@@ -550,7 +550,7 @@
       "ok": true,
       "count": 60,
       "error": "",
-      "latency_ms": 981,
+      "latency_ms": 1807,
       "cached": false
     },
     {
@@ -558,9 +558,9 @@
       "name": "中国人民银行",
       "region": "domestic",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": "",
-      "latency_ms": 1411,
+      "latency_ms": 2175,
       "cached": false
     },
     {
@@ -570,7 +570,7 @@
       "ok": true,
       "count": 3,
       "error": "",
-      "latency_ms": 1133,
+      "latency_ms": 1294,
       "cached": false
     },
     {
@@ -578,9 +578,9 @@
       "name": "国家统计局",
       "region": "domestic",
       "ok": true,
-      "count": 11,
+      "count": 9,
       "error": "",
-      "latency_ms": 1529,
+      "latency_ms": 3259,
       "cached": false
     },
     {
@@ -590,7 +590,7 @@
       "ok": true,
       "count": 50,
       "error": "",
-      "latency_ms": 1261,
+      "latency_ms": 1312,
       "cached": false
     },
     {
@@ -598,9 +598,9 @@
       "name": "财政部",
       "region": "domestic",
       "ok": true,
-      "count": 17,
+      "count": 20,
       "error": "",
-      "latency_ms": 1201,
+      "latency_ms": 1429,
       "cached": false
     },
     {
@@ -610,7 +610,7 @@
       "ok": false,
       "count": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&limit=60 (Caused by NameResolutionError(\"HTTPSConnection(host='api-one.wallstcn.com', port=443): Failed to resolve 'api-one.wallstcn.com' ([Errno -2] Name or service not known)\"))",
-      "latency_ms": 1423,
+      "latency_ms": 1507,
       "cached": false
     },
     {
@@ -618,9 +618,9 @@
       "name": "BBC中文",
       "region": "overseas",
       "ok": true,
-      "count": 17,
+      "count": 19,
       "error": "",
-      "latency_ms": 573,
+      "latency_ms": 365,
       "cached": false
     },
     {
@@ -628,9 +628,9 @@
       "name": "CNBC Economy",
       "region": "overseas",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": "",
-      "latency_ms": 318,
+      "latency_ms": 78,
       "cached": false
     },
     {
@@ -640,7 +640,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 166,
+      "latency_ms": 175,
       "cached": false
     },
     {
@@ -650,7 +650,7 @@
       "ok": true,
       "count": 80,
       "error": "",
-      "latency_ms": 594,
+      "latency_ms": 558,
       "cached": false
     },
     {
@@ -660,7 +660,7 @@
       "ok": true,
       "count": 80,
       "error": "",
-      "latency_ms": 546,
+      "latency_ms": 500,
       "cached": false
     },
     {
@@ -680,7 +680,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 1172,
+      "latency_ms": 455,
       "cached": false
     },
     {
@@ -688,9 +688,9 @@
       "name": "纽约时报中文网",
       "region": "overseas",
       "ok": true,
-      "count": 15,
+      "count": 20,
       "error": "",
-      "latency_ms": 54,
+      "latency_ms": 53,
       "cached": false
     },
     {
@@ -700,7 +700,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 53,
+      "latency_ms": 54,
       "cached": false
     },
     {
@@ -710,7 +710,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/Blogs/rss",
-      "latency_ms": 1576,
+      "latency_ms": 1336,
       "cached": false
     },
     {
@@ -720,7 +720,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://cn.nikkei.com/rss.html",
-      "latency_ms": 1266,
+      "latency_ms": 1254,
       "cached": false
     },
     {
@@ -730,7 +730,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.zaobao.com.sg/rss/realtime/china",
-      "latency_ms": 1548,
+      "latency_ms": 1545,
       "cached": false
     }
   ],
