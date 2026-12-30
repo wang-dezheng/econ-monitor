@@ -1,7 +1,7 @@
 {
-  "run_id": "20261229-152937",
-  "generated_at": "2026-12-29T15:29:37.880353+08:00",
-  "report_date": "2026-12-29",
+  "run_id": "20261230-145512",
+  "generated_at": "2026-12-30T14:55:12.699286+08:00",
+  "report_date": "2026-12-30",
   "composite": 31.2,
   "temperature": "偏冷",
   "regime": "偏冷 / 通缩压力",
@@ -41,28 +41,28 @@
     }
   },
   "news": {
-    "score": 37.5,
-    "policy_score": 17.8,
-    "policy_label": "偏收紧",
+    "score": 39.3,
+    "policy_score": 50.0,
+    "policy_label": "中性",
     "counts": {
-      "total": 33,
-      "positive": 1,
-      "negative": 4,
-      "neutral": 28,
-      "domestic": 32,
-      "overseas": 1,
-      "official": 28
+      "total": 104,
+      "positive": 8,
+      "negative": 15,
+      "neutral": 81,
+      "domestic": 28,
+      "overseas": 76,
+      "official": 26
     }
   },
   "narrative": {
     "verdict": "数据与情绪共振向下，短期以防御为主；外部环境偏紧，地产链仍是拖累",
-    "summary": "经济温度 31.2，处于「偏冷」区间，较 3 个月前明显走弱（-10.2 分）。结构上，偏冷 / 通缩压力格局：PPI 同比（5.3%）是主要支撑，新增人民币贷款同比（-82.6%）、沪铜 3 个月涨跌（-15.1%）、美国 CPI 同比（3.7%）是主要拖累。最新 CPI 0.6%、制造业 PMI 49.4，社零 0.5%、固投 —、出口 —。新闻面偏悲观（38 分），政策信号偏收紧。",
+    "summary": "经济温度 31.2，处于「偏冷」区间，较 3 个月前明显走弱（-10.2 分）。结构上，偏冷 / 通缩压力格局：PPI 同比（5.3%）是主要支撑，新增人民币贷款同比（-82.6%）、沪铜 3 个月涨跌（-16.4%）、美国 CPI 同比（3.7%）是主要拖累。最新 CPI 0.6%、制造业 PMI 49.4，社零 0.5%、固投 —、出口 —。新闻面偏悲观（39 分），政策信号中性。",
     "drivers": [
       "PPI 同比：5.3%，评分 72"
     ],
     "risks": [
       "新增人民币贷款同比：-82.6%，评分 5",
-      "沪铜 3 个月涨跌：-15.1%，评分 15",
+      "沪铜 3 个月涨跌：-16.4%，评分 15",
       "美国 CPI 同比：3.7%，评分 31",
       "新闻情绪偏弱，注意预期自我强化",
       "数据覆盖率仅 61%，结论置信度受影响"
@@ -88,7 +88,7 @@
       "score": 45.2,
       "score_delta_3m": 1.6,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.18,
       "source": "国家统计局",
@@ -124,7 +124,7 @@
       "score": 39.7,
       "score_delta_3m": -0.6,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.16,
       "source": "国家统计局",
@@ -178,7 +178,7 @@
       "score": 35.6,
       "score_delta_3m": -3.6,
       "period": "2026-09-30",
-      "age_days": 90,
+      "age_days": 91,
       "status": "ok",
       "weight": 0.1,
       "source": "国家统计局",
@@ -196,7 +196,7 @@
       "score": 47.6,
       "score_delta_3m": 5.6,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.08,
       "source": "国家统计局",
@@ -232,7 +232,7 @@
       "score": 30.8,
       "score_delta_3m": 2.8,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.55,
       "source": "国家统计局",
@@ -250,7 +250,7 @@
       "score": 72.5,
       "score_delta_3m": 1.2,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.45,
       "source": "国家统计局",
@@ -322,7 +322,7 @@
       "score": 5.0,
       "score_delta_3m": -6.4,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.2,
       "source": "中国人民银行",
@@ -358,7 +358,7 @@
       "score": 27.9,
       "score_delta_3m": -8.6,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.4,
       "source": "国家统计局 / 东方财富",
@@ -376,7 +376,7 @@
       "score": 28.6,
       "score_delta_3m": 6.3,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.3,
       "source": "国家统计局 / 东方财富",
@@ -394,7 +394,7 @@
       "score": 45.5,
       "score_delta_3m": -13.5,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.3,
       "source": "国家统计局 / 东方财富",
@@ -448,7 +448,7 @@
       "score": 31.0,
       "score_delta_3m": -6.0,
       "period": "2026-11-30",
-      "age_days": 29,
+      "age_days": 30,
       "status": "ok",
       "weight": 0.18,
       "source": "美国劳工部",
@@ -461,11 +461,11 @@
       "pillar": "external",
       "unit": "%",
       "decimals": 1,
-      "value": -15.134938001458787,
+      "value": -16.374908825674694,
       "prior": -15.105407882676447,
       "score": 15.0,
       "score_delta_3m": -54.6,
-      "period": "2026-12-28",
+      "period": "2026-12-29",
       "age_days": 1,
       "status": "ok",
       "weight": 0.15,
@@ -514,21 +514,21 @@
     {
       "key": "copper",
       "name": "沪铜主力",
-      "date": "2026-12-28",
-      "price": 93080.0,
-      "chg_1d": 0.2693094904664406,
-      "chg_1m": -0.6192611573777485,
-      "chg_3m": -16.385195831836153,
+      "date": "2026-12-29",
+      "price": 91720.0,
+      "chg_1d": -1.4611087236785614,
+      "chg_1m": -0.9717123731375565,
+      "chg_3m": -16.867579080939,
       "decimals": 0
     },
     {
       "key": "gold",
       "name": "沪金主力",
-      "date": "2026-12-28",
-      "price": 777.54,
-      "chg_1d": -0.5347183134626343,
-      "chg_1m": -1.0561946452204096,
-      "chg_3m": -16.909957468635795,
+      "date": "2026-12-29",
+      "price": 779.14,
+      "chg_1d": 0.20577719474239586,
+      "chg_1m": -0.8349242713503902,
+      "chg_3m": -17.068653539116553,
       "decimals": 2
     }
   ],
@@ -540,7 +540,7 @@
       "ok": true,
       "count": 60,
       "error": "",
-      "latency_ms": 4226,
+      "latency_ms": 1544,
       "cached": false
     },
     {
@@ -548,9 +548,9 @@
       "name": "中国人民银行",
       "region": "domestic",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": "",
-      "latency_ms": 1484,
+      "latency_ms": 2239,
       "cached": false
     },
     {
@@ -560,7 +560,7 @@
       "ok": true,
       "count": 3,
       "error": "",
-      "latency_ms": 935,
+      "latency_ms": 288,
       "cached": false
     },
     {
@@ -568,9 +568,9 @@
       "name": "国家统计局",
       "region": "domestic",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": "",
-      "latency_ms": 3942,
+      "latency_ms": 2396,
       "cached": false
     },
     {
@@ -580,7 +580,7 @@
       "ok": true,
       "count": 50,
       "error": "",
-      "latency_ms": 1326,
+      "latency_ms": 1432,
       "cached": false
     },
     {
@@ -590,7 +590,7 @@
       "ok": true,
       "count": 8,
       "error": "",
-      "latency_ms": 1502,
+      "latency_ms": 984,
       "cached": false
     },
     {
@@ -600,7 +600,7 @@
       "ok": false,
       "count": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&limit=60 (Caused by NameResolutionError(\"HTTPSConnection(host='api-one.wallstcn.com', port=443): Failed to resolve 'api-one.wallstcn.com' ([Errno -2] Name or service not known)\"))",
-      "latency_ms": 1450,
+      "latency_ms": 1393,
       "cached": false
     },
     {
@@ -608,9 +608,9 @@
       "name": "BBC中文",
       "region": "overseas",
       "ok": true,
-      "count": 14,
+      "count": 19,
       "error": "",
-      "latency_ms": 247,
+      "latency_ms": 308,
       "cached": false
     },
     {
@@ -620,7 +620,7 @@
       "ok": true,
       "count": 2,
       "error": "",
-      "latency_ms": 248,
+      "latency_ms": 72,
       "cached": false
     },
     {
@@ -630,7 +630,27 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 209,
+      "latency_ms": 791,
+      "cached": false
+    },
+    {
+      "id": "google_news_china",
+      "name": "Google News · China Economy",
+      "region": "overseas",
+      "ok": true,
+      "count": 80,
+      "error": "",
+      "latency_ms": 430,
+      "cached": false
+    },
+    {
+      "id": "google_news_macro",
+      "name": "Google News · Global Macro",
+      "region": "overseas",
+      "ok": true,
+      "count": 80,
+      "error": "",
+      "latency_ms": 491,
       "cached": false
     },
     {
@@ -640,7 +660,7 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "latency_ms": 101,
+      "latency_ms": 240,
       "cached": false
     },
     {
@@ -650,7 +670,7 @@
       "ok": true,
       "count": 0,
       "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 385,
+      "latency_ms": 2193,
       "cached": false
     },
     {
@@ -658,9 +678,9 @@
       "name": "纽约时报中文网",
       "region": "overseas",
       "ok": true,
-      "count": 13,
+      "count": 17,
       "error": "",
-      "latency_ms": 50,
+      "latency_ms": 105,
       "cached": false
     },
     {
@@ -668,29 +688,9 @@
       "name": "美联储",
       "region": "overseas",
       "ok": true,
-      "count": 0,
-      "error": "未抓到符合时间窗口的新闻",
-      "latency_ms": 130,
-      "cached": false
-    },
-    {
-      "id": "google_news_china",
-      "name": "Google News · China Economy",
-      "region": "overseas",
-      "ok": false,
-      "count": 0,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=8)",
-      "latency_ms": 14757,
-      "cached": false
-    },
-    {
-      "id": "google_news_macro",
-      "name": "Google News · Global Macro",
-      "region": "overseas",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Federal+Reserve+OR+inflation+OR+recession+when:3d&hl=en-US&gl=US&ceid=US:en",
-      "latency_ms": 14338,
+      "count": 1,
+      "error": "",
+      "latency_ms": 73,
       "cached": false
     },
     {
@@ -700,7 +700,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/Blogs/rss",
-      "latency_ms": 1406,
+      "latency_ms": 1399,
       "cached": false
     },
     {
@@ -710,7 +710,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://cn.nikkei.com/rss.html",
-      "latency_ms": 1270,
+      "latency_ms": 1340,
       "cached": false
     },
     {
@@ -720,12 +720,12 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.zaobao.com.sg/rss/realtime/china",
-      "latency_ms": 1585,
+      "latency_ms": 1570,
       "cached": false
     }
   ],
   "files": {
-    "html": "2026-12-29.html",
-    "markdown": "2026-12-29.md"
+    "html": "2026-12-30.html",
+    "markdown": "2026-12-30.md"
   }
 }
